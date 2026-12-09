@@ -1,0 +1,16 @@
+id,name,age,symptoms,severity,arrival,burst,department
+1,Patient1,21,checkup,Normal,3,3,General
+2,Patient2,22,checkup,Urgent,6,4,General
+3,Patient3,23,checkup,Normal,9,5,General
+4,Patient4,24,checkup,Normal,12,6,General
+5,Patient5,25,checkup,Urgent,15,2,General
+6,Patient6,26,checkup,Normal,18,3,General
+7,Patient7,27,checkup,Normal,21,4,General
+8,Patient8,28,checkup,Urgent,24,5,General
+9,Patient9,29,checkup,Normal,27,6,General
+10,Patient10,30,checkup,Normal,30,2,General
+11,Patient11,31,checkup,Urgent,33,3,General
+12,Patient12,32,checkup,Normal,36,4,General
+13,Patient13,33,checkup,Normal,39,5,General
+14,Patient14,34,checkup,Urgent,42,6,General
+15,Patient15,35,checkup,Normal,45,2,General

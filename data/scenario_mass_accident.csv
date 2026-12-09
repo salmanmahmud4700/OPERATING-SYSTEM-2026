@@ -1,0 +1,26 @@
+id,name,age,symptoms,severity,arrival,burst,department
+1,Victim1,19,trauma bleeding,Urgent,0,5,Emergency
+2,Victim2,20,trauma bleeding,Urgent,0,6,Emergency
+3,Victim3,21,trauma bleeding,Critical,0,7,Emergency
+4,Victim4,22,trauma bleeding,Urgent,1,8,Emergency
+5,Victim5,23,trauma bleeding,Urgent,1,9,Emergency
+6,Victim6,24,trauma bleeding,Critical,1,4,Emergency
+7,Victim7,25,trauma bleeding,Urgent,1,5,Emergency
+8,Victim8,26,trauma bleeding,Urgent,2,6,Emergency
+9,Victim9,27,trauma bleeding,Critical,2,7,Emergency
+10,Victim10,28,trauma bleeding,Urgent,2,8,Emergency
+11,Victim11,29,trauma bleeding,Urgent,2,9,Emergency
+12,Victim12,30,trauma bleeding,Critical,3,4,Emergency
+13,Victim13,31,trauma bleeding,Urgent,3,5,Emergency
+14,Victim14,32,trauma bleeding,Urgent,3,6,Emergency
+15,Victim15,33,trauma bleeding,Critical,3,7,Emergency
+16,Victim16,34,trauma bleeding,Urgent,4,8,Emergency
+17,Victim17,35,trauma bleeding,Urgent,4,9,Emergency
+18,Victim18,36,trauma bleeding,Critical,4,4,Emergency
+19,Victim19,37,trauma bleeding,Urgent,4,5,Emergency
+20,Victim20,38,trauma bleeding,Urgent,5,6,Emergency
+21,Victim21,39,trauma bleeding,Critical,5,7,Emergency
+22,Victim22,40,trauma bleeding,Urgent,5,8,Emergency
+23,Victim23,41,trauma bleeding,Urgent,5,9,Emergency
+24,Victim24,42,trauma bleeding,Critical,6,4,Emergency
+25,Victim25,43,trauma bleeding,Urgent,6,5,Emergency

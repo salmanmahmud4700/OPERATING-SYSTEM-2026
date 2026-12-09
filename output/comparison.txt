@@ -1,0 +1,9 @@
+fcfs M wait=3.50 tat=9.08 resp=3.50 thr=0.41 util=77.01 fair=0.77 crit=3.25 cs=0 makespan=29
+sjf M wait=2.75 tat=8.33 resp=2.75 thr=0.44 util=82.72 fair=0.59 crit=3.25 cs=0 makespan=27
+srtf M wait=2.58 tat=8.17 resp=2.17 thr=0.44 util=82.72 fair=0.55 crit=3.75 cs=6 makespan=27
+rr M wait=4.17 tat=9.75 resp=2.67 thr=0.46 util=85.90 fair=0.83 crit=4.00 cs=9 makespan=26
+prio-np M wait=5.17 tat=10.75 resp=5.17 thr=0.48 util=89.33 fair=0.54 crit=0.50 cs=0 makespan=25
+prio-p M wait=6.17 tat=11.75 resp=4.75 thr=0.50 util=93.06 fair=0.55 crit=0.00 cs=3 makespan=24
+aging M wait=5.00 tat=10.58 resp=3.92 thr=0.44 util=82.72 fair=0.72 crit=1.50 cs=9 makespan=27
+mlfq M wait=5.33 tat=10.92 resp=1.08 thr=0.46 util=85.90 fair=0.74 crit=8.00 cs=7 makespan=26
+WINNER srtf mean_wait=2.58

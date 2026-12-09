@@ -1,0 +1,21 @@
+PASS bash -n nexus-os/nexus.sh
+PASS bash -n nexus-os/core/analytics.sh
+PASS bash -n nexus-os/core/common.sh
+PASS bash -n nexus-os/core/export.sh
+PASS bash -n nexus-os/core/memory.sh
+PASS bash -n nexus-os/core/monitor.sh
+PASS bash -n nexus-os/core/patients.sh
+PASS bash -n nexus-os/core/resource.sh
+PASS bash -n nexus-os/core/scheduler.sh
+PASS bash -n nexus-os/tests/compare.sh
+PASS node --check nexus-os/dashboard/js/app.js
+PASS node --check nexus-os/dashboard/js/charts.js
+PASS node --check nexus-os/dashboard/js/engine.js
+PASS node --check nexus-os/dashboard/js/i18n.js
+PASS node --check nexus-os/dashboard/js/live-ui.js
+PASS node --check nexus-os/dashboard/js/polish.js
+PASS node --check nexus-os/dashboard/js/sample.js
+PASS node --check nexus-os/dashboard/js/scenarios.js
+schedulers bash vs JS: 192 identical, 0 mismatched
+resources/memory/deadlock bash vs JS: 98 identical, 0 mismatched
+Headless Chromium: 8 tabs, local + ?mode=demo, no page errors

@@ -1,0 +1,1 @@
+window.NXLang={Overview:'সারসংক্ষেপ',Patients:'রোগী',Scheduler:'সময়সূচি',Gantt:'গ্যান্ট',Resources:'সম্পদ',Memory:'ওয়ার্ড',Monitor:'পর্যবেক্ষণ',Compare:'তুলনা',Race:'প্রতিযোগিতা','What-If':'সম্ভাব্যতা',Heatmap:'হিটম্যাপ',Reports:'প্রতিবেদন',Settings:'সেটিংস'};
